@@ -262,7 +262,7 @@ void PathControl::fire_callback(const std_msgs::msg::Int32MultiArray::SharedPtr 
 void PathControl::handle_fire_center_state()
 {
   check_pilot_state_switch();
-  publish_offboard_control_mode_with_yawrate(); // TODO: check if we actually need this. Fatima made this separate offboard publisher callback because apparently she needed to send the yaw rate is doping that here via the body rate; however she was also sending that previously for the person following via the previous offboard publisher, which worked.
+  publish_offboard_control_mode_with_yawrate(); 
   capture_xy_hold_position();
 
   if (!has_fire_) {
@@ -359,7 +359,7 @@ void PathControl::home_pos_callback(const px4_msgs::msg::HomePosition::UniquePtr
   home_position_ = *msg;
 }
 
-// -----------------------------WITH AVG FOR MOT-----------------------------
+// ----------------------------- For Multi-object Tracking (MOT)-----------------------------
 void PathControl::detection_callback_rgb(const ultralytics_ros::msg::YoloResult::SharedPtr msg)
 {
   // stop RGB callback if a fire is detected.
@@ -419,7 +419,7 @@ void PathControl::detection_callback_rgb(const ultralytics_ros::msg::YoloResult:
     det_bbox_x_, det_bbox_y_, det_bbox_size_);
 }
 
-// -------------------------WITHOUT MOT 
+// -------------------------WITHOUT MOT-------------------------------
 // void PathControl::detection_callback_rgb(const ultralytics_ros::msg::YoloResult::SharedPtr msg)
 // {
 //   // if (msg->detections.empty()) {
