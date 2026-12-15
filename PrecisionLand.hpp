@@ -49,10 +49,10 @@ private:
 	bool positionReached(const Eigen::Vector3f& target) const;
 
     float _target_lost_timer = 0.0f;
-    float _target_lost_debounce = 0.5f; // Standardwert 0.5 s
+    float _target_lost_debounce = 0.5f; 
 	
-	float _search_altitude = 10.0f;  // Höhe für Search-State
-	float _search_layer_spacing = 2.0f;   // Abstand zwischen den Spiralschichten
+	float _search_altitude = 10.0f; 
+	float _search_layer_spacing = 2.0f;   
 
 	enum class State {
 		Idle,
