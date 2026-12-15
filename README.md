@@ -20,7 +20,7 @@ Each package has a detailed README.md. However, the summary is below:
 | `waypoint_publisher` | Publishes waypoints |
 | `path_tracking_sd` | Path tracking and control, with the main integration in [`path_control.cpp`](https://github.com/FatimaYousif/IFFS_security_drone/blob/main/path_tracking_sd/src/path_control.cpp) |
 
-Other branches: `precision_landing`, `CARTS_UAV_coord`.
+Other branches: `precision_landing`, `CARTS_UAV_comm`.
 
 ## Requirements
 
