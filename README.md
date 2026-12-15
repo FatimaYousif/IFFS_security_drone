@@ -8,6 +8,9 @@ The `main` branch integrates the work packages of the security drone project:
 
 Everything runs in ROS2 with PX4.
 
+**TL;DR:** The main PX4 + ROS2 integration is in [`path_control.cpp`](https://github.com/FatimaYousif/IFFS_security_drone/blob/main/path_tracking_sd/src/path_control.cpp).
+
+
 ## Repository structure
 
 Each package has a detailed README.md. However, the summary is below:
@@ -18,7 +21,7 @@ Each package has a detailed README.md. However, the summary is below:
 | `geo_to_local_path_sd` | Converts geographic coordinates (lat/lon) to the local frame |
 | `grasp_path_planner` | Plans the path (triggered through the `plan` service) |
 | `waypoint_publisher` | Publishes waypoints |
-| `path_tracking_sd` | Path tracking and control, with the main integration in [`path_control.cpp`](https://github.com/FatimaYousif/IFFS_security_drone/blob/main/path_tracking_sd/src/path_control.cpp) |
+| `path_tracking_sd` | Path tracking and control + anomaly response |
 
 Other branches: `precision_landing`, `CARTS_UAV_comm`.
 
