@@ -3,8 +3,8 @@
 The `main` branch integrates the work packages of the security drone project:
 
 - **Path planning**: KML parsing, geo-to-local conversion, grasp path planner and waypoint publishing
-- **Fire detection and tracking**: ArUco and YOLO (Ultralytics) based detection and tracking
-- **Person following**: the drone follows a tracked target
+- **Fire detection**: ArUco and YOLO (Ultralytics) based detection and tracking
+- **Person tracking and following**: the drone follows a tracked target
 
 Everything runs in ROS2 with PX4.
 
