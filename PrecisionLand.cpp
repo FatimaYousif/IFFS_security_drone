@@ -250,7 +250,7 @@ void PrecisionLand::generateSearchWaypoints()
     double current_z = _vehicle_local_position->positionNed().z();
     const double target_z = _search_altitude; // Always search at configured altitude
     const double max_radius = 2.0;
-    const double layer_spacing = _search_layer_spacing; // jetzt als Parameter
+    const double layer_spacing = _search_layer_spacing;
     const int points_per_layer = 16;
 
     std::vector<Eigen::Vector3f> waypoints;
